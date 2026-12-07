@@ -1,5 +1,6 @@
 /staging/
 /types/
+# Build output, root only: lib = frontend library, dist = backend library. Keep only what this repo builds.
 /lib/
 /test/bench/lib/
 /dist/
@@ -40,6 +41,5 @@ npm-debug.log
 *.iml
 /.vs/
 .*.swp
-/lib
 .turbo/turbo-build.log
 trace-resolution.txt
